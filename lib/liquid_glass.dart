@@ -1200,7 +1200,7 @@ final class _PlacedCorners extends _PlacedShape {
 
   @override
   void pushClip(ui.SceneBuilder builder) =>
-      builder.pushClipRSuperellipse(_outline);
+      builder.pushClipRSuperellipse(_outline, clipBehavior: Clip.antiAlias);
 
   @override
   void clip(Canvas canvas) => canvas.clipRSuperellipse(_outline);
